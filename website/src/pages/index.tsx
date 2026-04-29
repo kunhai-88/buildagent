@@ -48,6 +48,20 @@ function SprintHero() {
           </Link>
         </div>
 
+        <Link
+          className={styles.benchCard}
+          to="https://benchlab.buildagent.dev/">
+          <span className={styles.benchKicker}>Live Lab</span>
+          <span className={styles.benchTitle}>OpenRouter Bench Lab</span>
+          <span className={styles.benchDescription}>
+            同一个需求，直接对比不同模型生成出来的真实页面、成本、Token、耗时和测试结果。
+          </span>
+          <span className={styles.benchMeta}>
+            查看模型生成结果对比
+            <span className={styles.benchArrow} aria-hidden="true">→</span>
+          </span>
+        </Link>
+
         <p className={styles.sprintNote}>（Day 30 后这里会有更多内容）</p>
       </div>
     </header>
