@@ -38,7 +38,7 @@ const config: Config = {
           // Source of truth is repo-root docs/; website/docs was only stubs.
           path: '../docs',
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/defto-ai/buildagent/tree/main/',
+          editUrl: 'https://github.com/kunhai-88/buildagent/tree/main/',
           exclude: [
             '**/WRITING_PLAN.md',
             '**/PROJECT_PLAN.md',
@@ -85,7 +85,7 @@ const config: Config = {
           'aria-label': 'X (Twitter)',
         },
         {
-          href: 'https://github.com/defto-ai/buildagent',
+          href: 'https://github.com/kunhai-88/buildagent',
           position: 'right',
           className: 'navbar-icon-github',
           'aria-label': 'GitHub',
@@ -104,7 +104,7 @@ const config: Config = {
             },
             {
               label: 'GitHub',
-              href: 'https://github.com/defto-ai/buildagent',
+              href: 'https://github.com/kunhai-88/buildagent',
             },
           ],
         },

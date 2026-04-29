@@ -4,7 +4,7 @@
 
 ### Prerequisites
 - Cloudflare account
-- GitHub repository pushed to defto-ai/buildagent
+- GitHub repository pushed to kunhai-88/buildagent
 - Domain buildagent.dev registered
 
 ### Steps
@@ -13,7 +13,7 @@
 1. Go to [Cloudflare Pages](https://dash.cloudflare.com/pages)
 2. Click "Create a project"
 3. Connect your GitHub account
-4. Select `defto-ai/buildagent` repository
+4. Select `kunhai-88/buildagent` repository
 
 #### 2. Configure Build Settings
 - **Framework preset**: Docusaurus

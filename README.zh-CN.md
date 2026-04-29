@@ -200,7 +200,7 @@ MIT License - 详见 [LICENSE](LICENSE)
 
 ## 📮 联系
 
-- GitHub Issues: [提问](https://github.com/defto-ai/buildagent/issues)
+- GitHub Issues: [提问](https://github.com/kunhai-88/buildagent/issues)
 - Website: [buildagent.dev](https://buildagent.dev)
 
 ---

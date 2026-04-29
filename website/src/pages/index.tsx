@@ -43,7 +43,7 @@ function SprintHero() {
           </Link>
           <Link
             className={clsx('button button--secondary button--lg', styles.ctaSecondary)}
-            to="https://github.com/defto-ai/buildagent">
+            to="https://github.com/kunhai-88/buildagent">
             GitHub
           </Link>
         </div>

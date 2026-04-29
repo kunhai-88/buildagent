@@ -94,6 +94,6 @@ buildagent/
 ## Navigation
 
 - **Website**: https://buildagent.dev
-- **GitHub**: https://github.com/defto-ai/buildagent
+- **GitHub**: https://github.com/kunhai-88/buildagent
 - **English README**: [README.md](README.md)
 - **Chinese README**: [README.zh-CN.md](README.zh-CN.md)
